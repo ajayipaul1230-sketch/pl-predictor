@@ -1,0 +1,12 @@
+streamlit
+pandas
+scikit-learn
+scipy
+matplotlib
+pyarrow
+requests
+python-dotenv
+joblib
+sqlalchemy
+psycopg2-binary
+psycopg[binary]
